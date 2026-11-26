@@ -1,6 +1,5 @@
 # 💫 About Me:
-Hi there, I'm a Full-Stack Developer 👋<br><br>I build end-to-end web and mobile applications—from clean, responsive user interfaces to scalable backend architectures, APIs, and production deployments. I love turning complex ideas into fast, reliable products and working across the entire stack.<br><br>🛠 Tech Stack<br>- **Frontend:** React, Next.js, TypeScript, Tailwind CSS, HTML5/CSS3<br>- **Backend:** Node.js, Python, Go, REST & GraphQL APIs, WebSockets<br>- **Databases & Caching:** PostgreSQL, MongoDB, MySQL, Redis<br>- **DevOps & Cloud:** Docker, Kubernetes, CI/CD, Linux, Nginx, AWS<br><br>⚡ What I Focus On<br>- Architecting scalable, maintainable full-stack systems from scratch<br>- Writing clean, production-ready code with strong performance and security<br>- Automating workflows, bots, integrations, and cloud deployments
-
+Hi there, I'm a Full-Stack Developer 👋<br><br>I build end-to-end web and mobile applications—from clean, responsive user interfaces to scalable backend architectures, APIs, and production deployments. I love turning complex ideas into fast, reliable products and working across the entire stack.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/a4uuz) 
